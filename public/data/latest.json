@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-01",
-  "file": "/data/daily/kse100_2026-12-01.csv",
-  "asOfUtc": "2026-12-01T11:11:22+00:00",
+  "date": "2026-12-02",
+  "file": "/data/daily/kse100_2026-12-02.csv",
+  "asOfUtc": "2026-12-02T11:00:27+00:00",
   "isClosing": true,
-  "indexClose": 177581.48,
-  "indexChange": 0.4765893421695644,
-  "indexPoints": 842.320000000007,
-  "report": "/data/reports/kse100_2026-12-01_summary.md",
-  "marketCloseChart": "/data/charts/kse100_2026-12-01_market_close.png",
+  "indexClose": 177094.88,
+  "indexChange": -0.2740150605795133,
+  "indexPoints": -486.6000000000058,
+  "report": "/data/reports/kse100_2026-12-02_summary.md",
+  "marketCloseChart": "/data/charts/kse100_2026-12-02_market_close.png",
   "rowCount": 100,
-  "generatedAt": "2026-12-01T11:14:04+00:00"
+  "generatedAt": "2026-12-02T11:00:57+00:00"
 }
