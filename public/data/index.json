@@ -1,5 +1,5 @@
 {
-  "latest": "2026-12-03",
+  "latest": "2026-12-04",
   "sessions": [
     {
       "date": "2026-07-21",
@@ -1039,6 +1039,17 @@
       "indexPoints": -2852.0899999999965,
       "report": "/data/reports/kse100_2026-12-03_summary.md",
       "marketCloseChart": "/data/charts/kse100_2026-12-03_market_close.png"
+    },
+    {
+      "date": "2026-12-04",
+      "file": "/data/daily/kse100_2026-12-04.csv",
+      "asOfUtc": "2026-12-04T12:08:00+00:00",
+      "isClosing": true,
+      "indexClose": 173789.3,
+      "indexChange": -0.26026327976039765,
+      "indexPoints": -453.4900000000198,
+      "report": "/data/reports/kse100_2026-12-04_summary.md",
+      "marketCloseChart": "/data/charts/kse100_2026-12-04_market_close.png"
     }
   ]
 }
